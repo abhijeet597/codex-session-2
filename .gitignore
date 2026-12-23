@@ -1,3 +1,6 @@
 .venv/
 .env
-.git-work
+.git-work__pycache__/
+*.pyc
+.pytest_cache/
+support.db
